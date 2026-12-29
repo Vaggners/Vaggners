@@ -1,14 +1,14 @@
-## Olá, Sou Vagner Santos 👋
+# Olá, sou Vagner Santos 👋
 
-- 🔭 Trabalho na torre de controle de tráfego de trens no RS.
-- 🌱 Atualmente estou aprendendo Python e DIO bootcamp Suzano
+- 🚆 Trabalho na torre de controle de tráfego de trens no RS
+- 🎓 Estudante de ADS (Análise e Desenvolvimento de Sistemas) na Unisinos EAD
+- 🌱 Atualmente aprendendo JavaScript e Node.js, com foco em back-end
+- 🤖 No bootcamp CI&T Jornada GenAI (DIO), explorando chatbots, copilotos e agentes de IA
+- 🐍 Também estudo Python, com interesse em IA e automação
 - 👯 Colaboro com projetos open source para aprender
-- 🤔 I’m looking for help with ...
-- 💬 Criador da plataforma de estudo a distância Moodle Trensurb ( 2021 )
-- 📫 Contate-me por linkedin: Quando eu criar
+- 💬 Criador da plataforma de estudo a distância Moodle Trensurb (2021)
 - 😄 Pronouns: Mister/Mr.
-- ⚡ Fun fact: Skate Street e bom café
-  ;)
+- ⚡ Fun fact: Skate Street e bom café ;)
 
 
 ## Habilidades
